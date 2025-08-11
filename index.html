@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>رونق البيوت | المطابخ والخزائن</title>
+  <meta name="description" content="مصنع رونق البيوت: تصميم وتنفيذ مطابخ وخزائن بجودة عالية في الشرقية.">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <img src="assets/brand/logo.jpg" alt="شعار رونق البيوت">
+    <div>
+      <h1>رونق البيوت</h1>
+      <p>للمطابخ والخزائن</p>
+    </div>
+  </div>
+  <nav class="nav">
+    <a href="#home">الرئيسية</a>
+    <a href="#modules">الموديولات</a>
+    <a href="#gallery">الأعمال</a>
+    <a href="#designer">مصمم سريع</a>
+    <a href="#contact" class="btn-primary">تواصل</a>
+  </nav>
+</header>
+
+<section id="home" class="hero" style="--hero:url('assets/gallery/kitchen_1.jpg')">
+  <div class="hero-layer"></div>
+  <div class="hero-inner">
+    <h2>تفصيل مطابخ حديثة — من المصنع مباشرة</h2>
+    <p>أفضل سعر مقابل جودة، مواصفات معتمدة وضمان حتى 10 سنوات على المفصلات.</p>
+    <div class="hero-actions">
+      <a href="https://wa.me/966507843508" class="btn-primary" target="_blank" rel="noopener">تواصل واتساب</a>
+      <a href="#gallery" class="btn-secondary">شاهد أعمالنا</a>
+    </div>
+    <ul class="hero-bullets">
+      <li>ألمنيوم سماكة 1.1 مم — قطاع خاص</li>
+      <li>فورميكا داخلية 4 مم — الأرفف دبل</li>
+      <li>مفصلات Blum هيدروليك (ضمان 10 سنوات)</li>
+      <li>رخام: صب وطني / ألواح وطنية / كوريان / Top Art / Wellstone / Gulfstone</li>
+    </ul>
+  </div>
+</section>
+
+<section id="modules" class="section section-tight">
+  <div class="section-header">
+    <h3>موديولات جاهزة بالصور</h3>
+    <p>اضغط لإضافتها في مساحة التصميم.</p>
+  </div>
+  <div class="cards" id="moduleCards"></div>
+</section>
+
+<section id="designer" class="section">
+  <div class="section-header">
+    <h3>مساحة التصميم السريعة</h3>
+    <p>شبكة 10 سم. أضف بطاقات الموديولات ثم حرّك وعدّل العرض.</p>
+  </div>
+  <div class="designer">
+    <aside class="panel">
+      <label>عرض الجدار (سم)<input id="roomW" type="number" min="200" value="360"></label>
+      <label>عمق الغرفة (سم)<input id="roomD" type="number" min="100" value="250"></label>
+      <div class="stack">
+        <button id="applyRoom" class="btn-ghost">تطبيق</button>
+        <div class="est">الأمتار الطولية: <b id="lm">0.0 م</b></div>
+        <button id="exportPNG" class="btn-secondary">تصدير صورة</button>
+        <button id="exportJSON" class="btn-secondary">تصدير JSON</button>
+        <button id="clearAll" class="btn-ghost">مسح التصميم</button>
+      </div>
+    </aside>
+    <div class="canvas-wrap">
+      <canvas id="grid" width="1200" height="700"></canvas>
+      <div id="itemsLayer" class="items-layer"></div>
+    </div>
+  </div>
+  <div class="section-sub">
+    <h4>عينات تصاميم 3D</h4>
+    <div class="slider" id="designSlider">
+      <img src='assets/designs/design_1.jpg' alt='تصميم 3D'><img src='assets/designs/design_2.jpg' alt='تصميم 3D'><img src='assets/designs/design_3.jpg' alt='تصميم 3D'><img src='assets/designs/design_4.jpg' alt='تصميم 3D'><img src='assets/designs/design_5.jpg' alt='تصميم 3D'>
+    </div>
+  </div>
+</section>
+
+<section id="gallery" class="section">
+  <div class="section-header">
+    <h3>من أعمالنا</h3>
+    <p>صور حقيقية من تنفيذنا.</p>
+  </div>
+  <div class="slider" id="heroSlider">
+    <img src='assets/gallery/kitchen_1.jpg' alt='مطبخ من أعمالنا'><img src='assets/gallery/kitchen_2.jpg' alt='مطبخ من أعمالنا'><img src='assets/gallery/kitchen_3.jpg' alt='مطبخ من أعمالنا'><img src='assets/gallery/kitchen_4.jpg' alt='مطبخ من أعمالنا'><img src='assets/gallery/kitchen_5.jpg' alt='مطبخ من أعمالنا'>
+  </div>
+  <div class="section-sub">
+    <label class="upload"><input id="galleryInput" type="file" accept="image/*" multiple> + إضافة صور</label>
+    <div id="galleryGrid" class="gallery-grid">
+      <img src='assets/gallery/kitchen_1.jpg' alt='مطبخ'><img src='assets/gallery/kitchen_2.jpg' alt='مطبخ'><img src='assets/gallery/kitchen_3.jpg' alt='مطبخ'><img src='assets/gallery/kitchen_4.jpg' alt='مطبخ'><img src='assets/gallery/kitchen_5.jpg' alt='مطبخ'><img src='assets/gallery/kitchen_6.jpg' alt='مطبخ'><img src='assets/gallery/kitchen_7.jpg' alt='مطبخ'><img src='assets/gallery/kitchen_8.jpg' alt='مطبخ'><img src='assets/gallery/kitchen_9.jpg' alt='مطبخ'>
+    </div>
+  </div>
+</section>
+
+<section id="quote" class="section">
+  <div class="section-header"><h3>طلب تسعير</h3><p>يولّد رسالة واتساب جاهزة.</p></div>
+  <form id="quoteForm" class="form">
+    <div class="grid">
+      <label>الاسم<input type="text" name="name" required></label>
+      <label>رقم الجوال<input type="tel" name="phone" required pattern="^0?5\d{8}$"></label>
+      <label>المدينة<input type="text" name="city"></label>
+      <label>شكل المطبخ
+        <select name="shape"><option>خط مستقيم</option><option>L</option><option>U</option><option>مع جزيرة</option></select>
+      </label>
+      <label>الطول الرئيسي (سم)<input type="number" name="len1" min="50"></label>
+      <label>الطول الفرعي (سم)<input type="number" name="len2" min="0"></label>
+      <label>ارتفاع السقف (سم)<input type="number" name="height" min="200" max="400"></label>
+      <label>مادة الأبواب
+        <select name="door"><option>ألمنيوم (صاج)</option><option>ألمنيوم (بروفايل U/L)</option><option>خشب HPL</option></select>
+      </label>
+      <label>الداخلية
+        <select name="interior"><option>فورميكا 4 مم</option><option>ميلامين 16 مم</option></select>
+      </label>
+      <label>الرخام/السطح
+        <select name="top"><option>وطني مصبوب</option><option>ألواح Top Art / Gulfstone / Wellstone</option><option>كوريان</option></select>
+      </label>
+      <label>الأجهزة<input name="appliances" placeholder="حوض، موقد، فرن، ثلاجة..."></label>
+      <label>إضافات<input name="extras" placeholder="سلة، إضاءة، ليزر..."></label>
+      <label class="full">ملاحظات<textarea name="notes" rows="3"></textarea></label>
+    </div>
+    <div class="actions">
+      <button type="button" id="genMsg" class="btn-primary">توليد رسالة واتساب</button>
+      <button type="reset" class="btn-ghost">تفريغ</button>
+    </div>
+    <p id="waPreview" class="wa-preview" hidden></p>
+    <a id="waLink" class="btn-secondary" href="#" target="_blank" rel="noopener" hidden>إرسال عبر واتساب</a>
+  </form>
+</section>
+
+<section id="contact" class="section">
+  <div class="section-header"><h3>تواصل معنا</h3><p>اختَر الطريقة الأنسب لك.</p></div>
+  <div class="contact-cards">
+    <a href="https://wa.me/966507843508" class="cta" target="_blank" rel="noopener">واتساب</a>
+    <a href="tel:+966507843508" class="cta" target="_blank" rel="noopener">اتصال مباشر</a>
+    <a href="https://maps.app.goo.gl/sGyRQiyw2ap3QUJu9?g_st=ipc" class="cta" target="_blank" rel="noopener">الموقع على الخريطة</a>
+    <a href="https://www.tiktok.com/@rawnaq.b?_t=ZS-8ym2RHDz1EO&_r=1" class="cta" target="_blank" rel="noopener">تيك توك</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div><b>رونق البيوت</b> — مصنع تفصيل مطابخ وخزائن</div>
+  <div class="tiny">© جميع الحقوق محفوظة</div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
